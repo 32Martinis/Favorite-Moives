@@ -1,4 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## frame. — Favorite Movies
+
+A personal movie journal built with Next.js. Browse a growing movie feed, search films, save favorites in your browser, and export a shareable collection image.
+
+### Movie search
+
+Movie search, genres, and posters come from [OMDb](https://www.omdbapi.com/) using IMDb identifiers. The home page loads 20 movies first in a four-column grid on desktop, then requests more as you scroll. Search results also load in pages. Select a poster to open a detail page with the synopsis, director, cast, release date, and year. Create an OMDb API key and add it to `.env.local`:
+
+```bash
+OMDB_API_KEY=your_api_key
+```
+
+Favorites (including their posters and genres) are stored in local storage on the current browser. `.env.local` is ignored by git and should not be committed.
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Then open [http://localhost:3000](http://localhost:3000).
 
 ## Getting Started
 
